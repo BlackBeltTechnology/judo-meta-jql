@@ -93,9 +93,9 @@
         <maven.compiler.target>21</maven.compiler.target>
         <tycho-version>4.0.13</tycho-version>
 
-        <emf-genmodel-generator-version>1.1.1.20261208_193727_2bbc65a3_develop</emf-genmodel-generator-version>
-        <judo-genmodel-generator-version>1.1.2.20261209_041835_55e7e0cc_develop</judo-genmodel-generator-version>
-        <judo-epp-common-version>4.35.0.20261208_191306_443458da_develop</judo-epp-common-version>
+        <emf-genmodel-generator-version>1.1.1.20261229_164131_ba67f5d0_develop</emf-genmodel-generator-version>
+        <judo-genmodel-generator-version>1.1.2.20261229_215737_89ed04c4_develop</judo-genmodel-generator-version>
+        <judo-epp-common-version>4.35.0.20261229_164211_1e27518b_develop</judo-epp-common-version>
 
         <xtext-version>2.39.0</xtext-version>
         <emf-mwe2-launch-version>2.14.0</emf-mwe2-launch-version>
