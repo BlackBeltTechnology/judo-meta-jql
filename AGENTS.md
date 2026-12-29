@@ -83,9 +83,9 @@ judo-meta-jql/
 - **Tycho 4.0.13** — Eclipse plugin packaging, P2 site generation, version management
 - **JUnit 5** — Unit testing with Xtext testing support
 - **Pax Exam** — OSGi integration testing in Karaf container
-- **JaCoCo 0.8.12** — Code coverage
+- **JaCoCo 0.8.16** — Code coverage
 - **SonarQube** — Static analysis
-- **Lombok 1.18.34** — Annotation processing (non-Eclipse modules only)
+- **Lombok 1.18.48** — Annotation processing (non-Eclipse modules only)
 - **SLF4J 2.0.16** / **Logback 1.5.12** — Logging
 
 ## Build Commands
