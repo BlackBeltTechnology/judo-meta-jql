@@ -137,7 +137,7 @@ All builds use the Maven Wrapper (`./mvnw`) for consistency:
 | `logback-test.xml` | Shared Logback configuration for test logging |
 | `model/META-INF/MANIFEST.MF` | OSGi manifest — exports, imports, bundle metadata |
 | `model/src/main/java/hu/blackbelt/judo/meta/jql/JqlDsl.xtext` | Xtext grammar defining JQL syntax |
-| `model/src/workflow/generateModel.mwe2` | MWE2 workflow for Ecore/Xtext code generation |
+| `model/src/main/java/hu/blackbelt/judo/meta/jqlinternal/GenerateJqlDsl.mwe2` | MWE2 workflow for Ecore/Xtext code generation |
 
 ## Development Environment
 
