@@ -4,4 +4,4 @@ Quick fixes for JQL validation issues.
 
 | File | Purpose |
 | --- | --- |
-| `JqlDslQuickfixProvider.xtend` | Extends `DefaultQuickfixProvider`. The only fix, `capitalizeName`, is commented out, so no quick fix is offered. |
+| `JqlDslQuickfixProvider.xtend` | Extends `DefaultQuickfixProvider`. The only own fix, `capitalizeName`, is commented out, so the class adds no quick fix; inherited behaviour applies. |

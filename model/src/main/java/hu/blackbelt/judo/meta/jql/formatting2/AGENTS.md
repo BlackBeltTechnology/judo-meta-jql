@@ -4,4 +4,4 @@ Xtext formatter for JQL.
 
 | File | Purpose |
 | --- | --- |
-| `JqlDslFormatter.xtend` | `AbstractFormatter2` with dispatch `format` for `TernaryOperation` and `BinaryOperation` only. Other expression types get no formatting rules. |
+| `JqlDslFormatter.xtend` | `AbstractFormatter2` with dispatch `format` for `TernaryOperation` and `BinaryOperation` only. Both just call `format` on their operands and add no whitespace or line-break rules (TODO). |
