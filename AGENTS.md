@@ -58,7 +58,7 @@ judo-meta-jql/
 | Module | Type | Purpose |
 |--------|------|---------|
 | `osgi/` | bundle | Repackages model with Apache Felix Bundle Plugin; exports all `hu.blackbelt.judo.meta.jql.*` packages; includes `JqlDslModelBundleTracker` for discovering bundles with `JqlDsl-Models` manifest header |
-| `osgi-itest/` | jar | Pax Exam tests verifying bundle loading in Apache Karaf 4.4.7 container |
+| `osgi-itest/` | jar | Pax Exam tests verifying bundle loading in Apache Karaf 4.5.1 container |
 
 ### Eclipse IDE
 
